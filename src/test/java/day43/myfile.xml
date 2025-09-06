@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="mysuite">
+    <test name="my tests">
+        <classes>
+            <class name="day43.OrangeHRMTest"/>
+            <class name="day43.FirsttestCase"/>
+        </classes>
+    </test>
+</suite>
